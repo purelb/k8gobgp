@@ -67,7 +67,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux GOARCH=$TARGETARCH go build -mod=vendor -ldflags="-s -w" -o manager ./cmd/manager
 
 # Final runtime image
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG GOBGP_COMMIT
 # Records which gobgp-netlink revision this image carries, for anyone inspecting
